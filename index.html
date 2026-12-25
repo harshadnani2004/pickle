@@ -10,7 +10,7 @@
   <meta name="description"
     content="Home Delights - Inti Ruchulu (Ammamma Special) - Handcrafted traditional Andhra delicacies: Veg & Non-Veg Pickles, 100% Pure Desi Ghee Pindi Vantalu, Crunchy Hot Snacks & Stone-Ground Podis. Zero preservatives, made with Ammamma's heritage recipes. FSSAI Lic No. 20126081000685.">
   <meta name="keywords"
-    content="home delights inti ruchulu, ammamma special, andhra pickles, pindi vantalu, pure ghee ariselu, sunnundalu, putharekulu, bobbatlu, chekkalu, jantikalu, kandi podi, karivepaku podi, palli karam, chicken pickle, prawns pickle, mutton pickle">
+    content="home delights inti ruchulu, ammamma special, andhra pickles, pindi vantalu, Kobbari Ariselu, sunnundalu, putharekulu, bobbatlu, chekkalu, jantikalu, kandi podi, karivepaku podi, palli karam, chicken pickle, prawns pickle, mutton pickle">
   <meta name="author" content="HOME DELIGHTS - INTI RUCHULU | AMMAMMA SPECIAL">
   <link rel="canonical" href="https://homedelights.vercel.app/">
 
@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
 
   <!-- Font Awesome Icons -->
@@ -40,12 +40,24 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="./logo.jpg">
 </head>
 
 <body>
+  <!-- Opening splash: plays once per visit, skipped for deep links and bills -->
+  <script>
+    try {
+      if (!sessionStorage.getItem("hd_splash") && !location.search && !location.hash) {
+        sessionStorage.setItem("hd_splash", "1");
+        document.write('<div class="splash" aria-hidden="true"><img src="./logo.jpg" alt=""><b><span style="--i:0">H</span><span style="--i:1">o</span><span style="--i:2">m</span><span style="--i:3">e</span><span style="--i:4"> </span><span style="--i:5">D</span><span style="--i:6">e</span><span style="--i:7">l</span><span style="--i:8">i</span><span style="--i:9">g</span><span style="--i:10">h</span><span style="--i:11">t</span><span style="--i:12">s</span></b></div>');
+      }
+    } catch (e) { /* storage unavailable: no splash */ }
+  </script>
+  <div class="ann"><span id="annText">🚚 Delivery: ₹90 in Andhra Pradesh, ₹120 to other states</span></div>
+  <a href="#reviews" class="review-tab"><i class="fa-solid fa-star"></i> <span data-i18n="rev_tab">Customer Reviews</span></a>
 
 
   <!-- Main Navigation Header -->
@@ -58,6 +70,8 @@
           <span class="brand-sub">INTI RUCHULU • AMMAMMA SPECIAL</span>
         </div>
       </a>
+
+      <button type="button" class="search-pill" id="searchPill" aria-label="Search delicacies"><i class="fa-solid fa-magnifying-glass"></i><em>Search for “Mango Pickle”</em></button>
 
       <!-- Desktop & Mobile Nav Drawer -->
       <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
@@ -78,12 +92,12 @@
           </div>
           <button class="mobile-nav-close" id="closeMobileNav" aria-label="Close menu">&times;</button>
         </div>
-        <a href="#hero" class="nav-item active" data-i18n="nav_home">Home</a>
-        <a href="#categories" class="nav-item" data-i18n="nav_menu">Our Menu (54)</a>
-        <a href="#heritage" class="nav-item" data-i18n="nav_kitchen">Ammamma's Kitchen</a>
-        <a href="#pairing" class="nav-item" data-i18n="nav_pairing">Pairing Guide</a>
-        <a href="#reviews" class="nav-item" data-i18n="nav_reviews">Reviews</a>
-        <a href="#faq" class="nav-item" data-i18n="nav_faq">FAQ</a>
+        <a href="#hero" class="nav-item active"><i class="fa-solid fa-house"></i><span data-i18n="nav_home">Home</span></a>
+        <a href="#categories" class="nav-item"><i class="fa-solid fa-jar"></i><span data-i18n="nav_menu">Our Menu (52)</span></a>
+        <a href="#heritage" class="nav-item"><i class="fa-solid fa-fire-burner"></i><span data-i18n="nav_kitchen">Ammamma's Kitchen</span></a>
+        <a href="#pairing" class="nav-item"><i class="fa-solid fa-utensils"></i><span data-i18n="nav_pairing">Pairing Guide</span></a>
+        <a href="#reviews" class="nav-item"><i class="fa-solid fa-star"></i><span data-i18n="nav_reviews">Reviews</span></a>
+        <a href="#faq" class="nav-item"><i class="fa-solid fa-circle-question"></i><span data-i18n="nav_faq">FAQ</span></a>
         <div class="mobile-nav-footer">
           <a href="https://wa.me/917036763589?text=Hello%20Home%20Delights%20-%20Inti%20Ruchulu,%20I%20would%20like%20to%20order%20Ammamma%20Special%20delicacies"
             target="_blank" class="btn btn-whatsapp-checkout">
@@ -134,7 +148,7 @@
       <div class="search-input-wrapper">
         <i class="fa-solid fa-magnifying-glass"></i>
         <input type="text" id="globalSearchInput"
-          placeholder="Search fish, mutton, avakaya, gongura, ariselu, chekkalu, kandi podi, velluli karam...">
+          placeholder="Search fish, mutton, avakaya, gongura, kobbari ariselu, chekkalu, kandi podi, velluli karam...">
         <button id="clearSearchBtn" class="clear-search-btn">&times;</button>
       </div>
     </div>
@@ -147,17 +161,18 @@
       <div class="hero-bg-glow glow-2"></div>
 
       <div class="hero-container">
-        <!-- Brand banner: big logo seal in the centre, product photos circling it -->
-        <div class="hero-banner animate-scale-in" aria-label="Home Delights - Inti Ruchulu, Ammamma Special">
-          <div class="hero-banner-stage">
-            <span class="hero-banner-ring" aria-hidden="true"></span>
-            <img src="./logo.jpg" alt="Home Delights - Inti Ruchulu Ammamma Special logo" class="hero-banner-logo">
-            <img src="./Mango Pickle.png" alt="" class="hero-banner-dish dish-1" loading="lazy">
-            <img src="./Natu Kodi Pickle.png" alt="" class="hero-banner-dish dish-2" loading="lazy">
-            <img src="./Kobbari Vundalu.png" alt="" class="hero-banner-dish dish-3" loading="lazy">
-            <img src="./Masala Cashew.png" alt="" class="hero-banner-dish dish-4" loading="lazy">
-            <img src="./kandi_podi.jpg" alt="" class="hero-banner-dish dish-5" loading="lazy">
-            <img src="./Gongura Pickle.png" alt="" class="hero-banner-dish dish-6" loading="lazy">
+        <!-- Orbiting jars (built by theme.js) -->
+        <div class="jar-stage" id="jarStage">
+          <div class="jar-floor"></div>
+          <div id="jars" aria-hidden="true"></div>
+          <div class="jar-info">
+            <div class="jar-name" id="jarName"></div>
+            <div class="jar-buy">
+              <span id="jarPrice"></span>
+              <button type="button" class="pill" id="jarView" data-i18n="view">View</button>
+              <button type="button" class="pill solid" id="jarAdd" data-i18n="add">Add +</button>
+            </div>
+            <div class="dots" id="jarDots"></div>
           </div>
         </div>
 
@@ -172,7 +187,7 @@
 
           <div class="hero-actions animate-fade-up delay-2">
             <a href="#categories" class="btn btn-primary pulse-btn">
-              <span data-i18n="hero_btn_menu">Explore The Menu (54 Delights)</span>
+              <span data-i18n="hero_btn_menu">Explore The Menu (52 Delights)</span>
               <i class="fa-solid fa-arrow-right"></i>
             </a>
             <a href="#heritage" class="btn btn-secondary">
@@ -204,6 +219,24 @@
       </div>
     </section>
 
+    <!-- 3D PRODUCT RING (cards built by theme.js) -->
+    <section class="ring-section" id="ring">
+      <div class="t-wrap row-head">
+        <div>
+          <span class="section-tag" data-i18n="ring_tag">SHOP THE FAVOURITES</span>
+          <h2 class="t-title" data-i18n="ring_title">Pick a flavour. Give it a spin.</h2>
+        </div>
+        <a href="#categories" class="row-link" data-i18n="ring_all">View all categories →</a>
+      </div>
+      <div class="ring" id="ringStage" tabindex="0" role="group" aria-label="Favourite products. Use the left and right arrow keys."></div>
+      <div class="ring-nav">
+        <button type="button" class="round" id="ringPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="dots" id="ringDots"></div>
+        <button type="button" class="round" id="ringNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <p class="ring-hint" data-i18n="ring_hint">Drag or use the arrows · tap a card to bring it forward</p>
+    </section>
+
     <!-- TOP CATEGORIES: tap a tile to open that category's page (built by renderCategoryTiles in app.js) -->
     <section class="top-categories-section" id="categories">
       <div class="top-categories-container">
@@ -219,7 +252,7 @@
           <div class="trust-icon"><i class="fa-solid fa-cookie-bite"></i></div>
           <div class="trust-text">
             <h4 data-i18n="trust_1_title">100% Pure Desi Cow Ghee</h4>
-            <p data-i18n="trust_1_desc">Ariselu, Sunnundalu, Putharekulu & Bobbatlu made with pure cow ghee & bellam</p>
+            <p data-i18n="trust_1_desc">Kobbari Ariselu, Sunnundalu, Putharekulu & Bobbatlu made with pure cow ghee & bellam</p>
           </div>
         </div>
         <div class="trust-card">
@@ -246,6 +279,51 @@
       </div>
     </section>
 
+    <!-- BUILD-A-BOX BANNER -->
+    <section class="t-wrap">
+      <div class="box-banner">
+        <div>
+          <span class="section-tag" data-i18n="box_tag">MIX & MATCH</span>
+          <h2 class="t-title" data-i18n="box_title">Fill your own Ammamma box <i>with the taste of home</i></h2>
+          <ol class="box-steps">
+            <li><span data-i18n="box_1">Pick your favourites</span></li>
+            <li><span data-i18n="box_2">Add them to your box</span></li>
+            <li><span data-i18n="box_3">Order on WhatsApp</span></li>
+          </ol>
+          <button type="button" class="pill" onclick="openBoxBuilder()" aria-haspopup="dialog" data-i18n="box_cta">Start my box →</button>
+        </div>
+        <div class="fan" aria-hidden="true">
+          <img src="./thumbs/gongura-pickle.jpg" alt="" loading="lazy">
+          <img src="./thumbs/mango-pickle.jpg" alt="" loading="lazy">
+          <img src="./thumbs/masala-cashew.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS & TESTIMONIALS -->
+    <section class="reviews-section" id="reviews">
+      <div class="reviews-container">
+        <div class="section-header text-center">
+          <div class="seal" aria-hidden="true"><svg viewBox="0 0 112 112"><defs><path id="sealPath" d="M56 56m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs><text><textPath href="#sealPath" textLength="264" lengthAdjust="spacing">HOMEMADE • WITH LOVE • AMALAPURAM •</textPath></text></svg><i class="fa-solid fa-star"></i></div>
+          <span class="section-tag" data-i18n="reviews_tag">OUR NEW JOURNEY • HONEST EXPERIENCES</span>
+          <h2 class="section-title" data-i18n="reviews_title">Taste The Tradition & Share Your Review</h2>
+          <p class="section-desc" data-i18n="reviews_desc">Home Delights is freshly handcrafted in small batches with Ammamma's heritage recipes. Have you tasted our delicacies? Be among the first to share your review!</p>
+          
+          <div class="reviews-action-bar">
+            <button class="btn btn-primary add-review-trigger-btn" id="openReviewModalBtn">
+              <i class="fa-solid fa-pen-nib"></i>
+              <span data-i18n="btn_write_review">Write a Review / Share Your Experience</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Customer Reviews Grid (Populated via app.js) -->
+        <div class="reviews-grid" id="customerReviewsGrid">
+          <!-- Populated dynamically via renderCustomerReviews() -->
+        </div>
+      </div>
+    </section>
+
     <!-- HERITAGE CRAFT & TRADITION SECTION -->
     <section class="heritage-section" id="heritage">
       <div class="heritage-container">
@@ -267,7 +345,7 @@
               </div>
               <div class="craft-overlay-card">
                 <div class="card-quote-mark">“</div>
-                <p data-i18n="heritage_quote">Food in an Indian home is an emotion of warmth and memory. From sun-matured Avakaya and pure ghee Ariselu to crispy Chekkalu and stone-pounded Kandi Podi, every recipe carries Ammamma's lifelong love.</p>
+                <p data-i18n="heritage_quote">Food in an Indian home is an emotion of warmth and memory. From sun-matured Avakaya and Kobbari Ariselu to crispy Chekkalu and stone-pounded Kandi Podi, every recipe carries Ammamma's lifelong love.</p>
                 <span class="quote-author" data-i18n="heritage_author">— Ammamma (Home Delights - Inti Ruchulu)</span>
               </div>
             </div>
@@ -291,7 +369,7 @@
                 <div class="step-num">02</div>
                 <div class="step-detail">
                   <h4 data-i18n="step_2_title">Pure Desi Cow Ghee & Bellam (Pindi Vantalu)</h4>
-                  <p data-i18n="step_2_desc">Our traditional sweets—Ariselu, Sunnundalu, Putharekulu, and Bobbatlu—are crafted with 100% pure desi cow ghee, aged rice flour, and organic sugarcane jaggery.</p>
+                  <p data-i18n="step_2_desc">Our traditional sweets—Kobbari Ariselu, Sunnundalu, Putharekulu, and Bobbatlu—are crafted with 100% pure desi cow ghee, aged rice flour, and organic sugarcane jaggery.</p>
                 </div>
               </div>
 
@@ -318,6 +396,33 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <!-- WHY IT TASTES LIKE HOME -->
+    <section class="why">
+      <div class="t-wrap">
+        <span class="section-tag" data-i18n="why_tag">OUR KITCHEN</span>
+        <h2 class="t-title" data-i18n="why_title">Why it tastes like home</h2>
+        <!-- Brand Values & Quality Promises -->
+        <div class="stats-banner brand-promises-banner">
+          <div class="stat-box">
+            <h3>100%</h3>
+            <p data-i18n="stat_pure_ghee">Pure Desi Cow Ghee (Pindi Vantalu)</p>
+          </div>
+          <div class="stat-box">
+            <h3>Fresh</h3>
+            <p data-i18n="stat_small_batch">Small-Batch Handcrafted on Order</p>
+          </div>
+          <div class="stat-box">
+            <h3>0%</h3>
+            <p data-i18n="stat_zero_chem">Chemicals, Palm Oil & Preservatives</p>
+          </div>
+          <div class="stat-box">
+            <h3>Wood Ghani</h3>
+            <p data-i18n="stat_cold_pressed">Cold-Pressed Traditional Oils</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -361,60 +466,16 @@
       </div>
     </section>
 
-    <!-- CUSTOMER REVIEWS & TESTIMONIALS -->
-    <section class="reviews-section" id="reviews">
-      <div class="reviews-container">
-        <div class="section-header text-center">
-          <span class="section-tag" data-i18n="reviews_tag">OUR NEW JOURNEY • HONEST EXPERIENCES</span>
-          <h2 class="section-title" data-i18n="reviews_title">Taste The Tradition & Share Your Review</h2>
-          <p class="section-desc" data-i18n="reviews_desc">Home Delights is freshly handcrafted in small batches with Ammamma's heritage recipes. Have you tasted our delicacies? Be among the first to share your review!</p>
-          
-          <div class="reviews-action-bar">
-            <button class="btn btn-primary add-review-trigger-btn" id="openReviewModalBtn">
-              <i class="fa-solid fa-pen-nib"></i>
-              <span data-i18n="btn_write_review">Write a Review / Share Your Experience</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Dynamic Customer Reviews Grid (Populated via app.js) -->
-        <div class="reviews-grid" id="customerReviewsGrid">
-          <!-- Populated dynamically via renderCustomerReviews() -->
-        </div>
-
-        <!-- Brand Values & Quality Promises -->
-        <div class="stats-banner brand-promises-banner">
-          <div class="stat-box">
-            <h3>100%</h3>
-            <p data-i18n="stat_pure_ghee">Pure Desi Cow Ghee (Pindi Vantalu)</p>
-          </div>
-          <div class="stat-box">
-            <h3>Fresh</h3>
-            <p data-i18n="stat_small_batch">Small-Batch Handcrafted on Order</p>
-          </div>
-          <div class="stat-box">
-            <h3>0%</h3>
-            <p data-i18n="stat_zero_chem">Chemicals, Palm Oil & Preservatives</p>
-          </div>
-          <div class="stat-box">
-            <h3>Wood Ghani</h3>
-            <p data-i18n="stat_cold_pressed">Cold-Pressed Traditional Oils</p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
     <!-- FREQUENTLY ASKED QUESTIONS -->
     <!-- OFFICIAL MENU CARD WITH PRICES -->
     <section class="menu-card-section" id="menu-card">
       <div class="menu-card-container">
         <span class="section-tag" data-i18n="menu_card_tag">PRICE LIST</span>
         <h2 class="section-title" data-i18n="menu_card_title">Our Menu Card</h2>
-        <a href="./menu-card.png" target="_blank" rel="noopener" class="hero-menu-card"
+        <a href="./menu-card.png?v=2" target="_blank" rel="noopener" class="hero-menu-card"
           aria-label="Open the full Home Delights menu card">
-          <img src="./menu-card.png" alt="Home Delights - Inti Ruchulu Ammamma Special menu card with prices for Veg Pickles, Non-Veg Pickles, Pindi Vantalu, Hot Snacks and Podis"
-            class="hero-menu-card-img" width="752" height="1024" loading="lazy">
+          <img src="./menu-card.png?v=2" alt="Home Delights - Inti Ruchulu Ammamma Special menu card with prices for Veg Pickles, Non-Veg Pickles, Pindi Vantalu, Hot Snacks and Podis"
+            class="hero-menu-card-img" width="1024" height="1322" loading="lazy">
           <span class="hero-menu-card-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Tap to view full menu</span>
         </a>
       </div>
@@ -446,7 +507,7 @@
               <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-              <p data-i18n="faq_a2">We use <strong>100% Pure Desi Cow Ghee</strong> for Pindi Vantalu (Ariselu, Sunnundalu, Putharekulu, Bobbatlu, Kajjikayalu) and <strong>wood-pressed (Kachi Ghani) sesame and groundnut oils</strong> for our pickles and hot snacks. We NEVER use cheap palm oil, dalda, vanaspati, or artificial food chemicals.</p>
+              <p data-i18n="faq_a2">We use <strong>100% Pure Desi Cow Ghee</strong> for Pindi Vantalu (Kobbari Ariselu, Sunnundalu, Putharekulu, Bobbatlu, Kajjikayalu) and <strong>wood-pressed (Kachi Ghani) sesame and groundnut oils</strong> for our pickles and hot snacks. We NEVER use cheap palm oil, dalda, vanaspati, or artificial food chemicals.</p>
             </div>
           </div>
 
@@ -494,13 +555,24 @@
       </div>
     </section>
 
+    <!-- BULK ORDERS -->
+    <section class="t-wrap">
+      <div class="bulk">
+        <div>
+          <h2 data-i18n="bulk_title">Ordering for a wedding or a function?</h2>
+          <p data-i18n="bulk_desc">Tell us what you need on WhatsApp and we'll help you plan it.</p>
+        </div>
+        <a class="pill" target="_blank" rel="noopener" href="https://wa.me/917036763589?text=Hello%20Home%20Delights,%20I%20would%20like%20to%20ask%20about%20a%20bulk%20order" data-i18n="bulk_cta">Chat with us →</a>
+      </div>
+    </section>
+
     <!-- NEWSLETTER / BATCH RELEASE NOTIFICATION -->
     <section class="newsletter-section">
       <div class="newsletter-card">
         <div class="newsletter-content">
           <span class="section-tag light" data-i18n="news_tag">NEVER MISS A HARVEST</span>
           <h2 data-i18n="news_title">Join Ammamma's Inti Ruchulu Club</h2>
-          <p data-i18n="news_desc">Get notified when fresh seasonal batches of festive Ariselu, special seasonal pickles, and stone-ground podis drop.</p>
+          <p data-i18n="news_desc">Get notified when fresh seasonal batches of festive Kobbari Ariselu, special seasonal pickles, and stone-ground podis drop.</p>
 
           <form class="newsletter-form" id="newsletterForm">
             <div class="form-group">
@@ -626,17 +698,6 @@
         <span>Your Ammamma Special Order Box (<span id="cartCountHeader">0</span>)</span>
       </div>
       <button class="cart-close-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
-    </div>
-
-    <!-- Free Delivery Progress Bar (Fixed below header) -->
-    <div class="free-shipping-bar" id="freeShippingBar">
-      <div class="shipping-info">
-        <i class="fa-solid fa-truck-ramp-box"></i>
-        <span id="shippingProgressText" data-i18n="cart_free_delivery">Add ₹1199 for FREE Delivery</span>
-      </div>
-      <div class="progress-track">
-        <div class="progress-fill" id="shippingProgressFill" style="width: 0%;"></div>
-      </div>
     </div>
 
     <!-- Scrollable Cart Body (Jars, Bill Breakdown & Delivery Form) -->
@@ -784,7 +845,7 @@
             <option value="Mutton / Natu Kodi Pickle">Mutton / Natu Kodi Pickle</option>
             <option value="Avakaya / Magaya Pickle">Avakaya / Magaya Pickle</option>
             <option value="Garlic & Cashew Pickle">Garlic & Cashew Pickle</option>
-            <option value="Neti Ariselu / Sunnundalu (Pure Ghee)">Neti Ariselu / Sunnundalu (Pure Ghee)</option>
+            <option value="Kobbari Ariselu / Sunnundalu (Pure Ghee)">Kobbari Ariselu / Sunnundalu (Pure Ghee)</option>
             <option value="Dry Fruits Putharekulu / Bobbatlu">Dry Fruits Putharekulu / Bobbatlu</option>
             <option value="Chekkalu / Jantikalu / Hot Snacks">Chekkalu / Jantikalu / Hot Snacks</option>
             <option value="Kandi Podi / Karivepaku / Garlic Karam">Kandi Podi / Karivepaku / Garlic Karam</option>
@@ -881,6 +942,8 @@
 
   <!-- JavaScript -->
   <script src="app.js"></script>
+  <script src="theme.js"></script>
+  <script src="box.js"></script>
 </body>
 
 </html>

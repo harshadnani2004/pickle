@@ -253,18 +253,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 209,
-        "origPrice": 250
+        "price": 249,
+        "origPrice": 300
       },
       {
         "size": "500g",
-        "price": 409,
-        "origPrice": 480
+        "price": 479,
+        "origPrice": 560
       },
       {
         "size": "1kg",
-        "price": 799,
-        "origPrice": 950
+        "price": 949,
+        "origPrice": 1130
       }
     ],
     "pairing": "Elevates biryani, curd rice, ghee rice, or can be enjoyed as a savory pickle treat."
@@ -610,6 +610,40 @@ const PICKLE_PRODUCTS = [
     "pairing": "Hot rotis, theplas, poori, curd rice, or enjoyed by the spoonful."
   },
   {
+    "id": "pachimirchi-chintakaya-pickle",
+    "title": "Pachimirchi Chintakaya Pickle",
+    "subtitle": "Green Chilli & Raw Tamarind Pachadi",
+    "category": "veg-pickles",
+    "heat": "fiery",
+    "heatScore": 3,
+    "rating": 0,
+    "reviewsCount": 0,
+    "badge": "New Arrival",
+    "image": "./Pachimirchi Chintakaya Pickle.png",
+    "shortDesc": "Tangy raw green tamarind (chintakaya) pounded with fiery fresh green chillies and finished with a traditional tempering. Sharp, sour, and spicy.",
+    "oilType": "Cold-Pressed Groundnut Oil",
+    "ingredients": "Raw Green Tamarind (Chintakaya), Green Chillies, Cold-Pressed Oil, Mustard Seeds, Fenugreek, Turmeric, Rock Salt.",
+    "shelfLife": "12 Months",
+    "weights": [
+      {
+        "size": "250g",
+        "price": 199,
+        "origPrice": 230
+      },
+      {
+        "size": "500g",
+        "price": 349,
+        "origPrice": 410
+      },
+      {
+        "size": "1kg",
+        "price": 689,
+        "origPrice": 810
+      }
+    ],
+    "pairing": "Hot steamed rice with ghee, curd rice, or crisp dosas."
+  },
+  {
     "id": "chicken-bone",
     "title": "Chicken with Bone",
     "subtitle": "Natu Kodi Nilava Pachadi (Bone-In Heritage Recipe)",
@@ -729,18 +763,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 429,
-        "origPrice": 499
+        "price": 479,
+        "origPrice": 560
       },
       {
         "size": "500g",
-        "price": 849,
-        "origPrice": 999
+        "price": 939,
+        "origPrice": 1100
       },
       {
         "size": "1kg",
-        "price": 1649,
-        "origPrice": 1950
+        "price": 1849,
+        "origPrice": 2190
       }
     ],
     "pairing": "Hot rice, rasam rice, curd rice, or savored directly as a coastal treat."
@@ -763,18 +797,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 439,
-        "origPrice": 520
+        "price": 489,
+        "origPrice": 580
       },
       {
         "size": "500g",
-        "price": 859,
-        "origPrice": 1020
+        "price": 959,
+        "origPrice": 1140
       },
       {
         "size": "1kg",
-        "price": 1699,
-        "origPrice": 1999
+        "price": 1899,
+        "origPrice": 2230
       }
     ],
     "pairing": "Piping hot rice with melted cow ghee, or alongside Andhra Mudda Pappu."
@@ -831,18 +865,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 449,
-        "origPrice": 540
+        "price": 479,
+        "origPrice": 580
       },
       {
         "size": "500g",
-        "price": 899,
-        "origPrice": 1050
+        "price": 939,
+        "origPrice": 1100
       },
       {
         "size": "1kg",
-        "price": 1749,
-        "origPrice": 2050
+        "price": 1849,
+        "origPrice": 2170
       }
     ],
     "pairing": "Hot steamed rice with ghee, biryani, or warm parathas."
@@ -865,8 +899,8 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 439,
-        "origPrice": 520
+        "price": 489,
+        "origPrice": 580
       },
       {
         "size": "500g",
@@ -875,8 +909,8 @@ const PICKLE_PRODUCTS = [
       },
       {
         "size": "1kg",
-        "price": 1699,
-        "origPrice": 1990
+        "price": 1899,
+        "origPrice": 2220
       }
     ],
     "pairing": "Incredible as a spread on toast, stuffing in parathas, or mixed with hot ghee rice."
@@ -933,8 +967,8 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 429,
-        "origPrice": 510
+        "price": 479,
+        "origPrice": 570
       },
       {
         "size": "500g",
@@ -967,115 +1001,13 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 129,
-        "origPrice": 150
-      },
-      {
-        "size": "500g",
-        "price": 239,
-        "origPrice": 280
-      },
-      {
-        "size": "1kg",
-        "price": 449,
-        "origPrice": 530
-      }
-    ],
-    "pairing": "Timeless evening tea-time snack, festive crunch, or mid-day savory snack."
-  },
-  {
-    "id": "ghee-ariselu",
-    "title": "Neti / Ghee Ariselu",
-    "subtitle": "Pure Desi Cow Ghee & Bellam Traditional Delicacy",
-    "category": "pindi-vantalu",
-    "heat": "mild",
-    "heatScore": 0,
-    "rating": 5,
-    "reviewsCount": 420,
-    "badge": "Pure Cow Ghee",
-    "image": "./Ghee Ariselu.png",
-    "shortDesc": "The pride of Sankranti! Freshly harvested paddy rice flour soaked and pounded by hand, simmered in organic unrefined jaggery syrup and fried in 100% pure desi cow ghee.",
-    "oilType": "100% Pure Desi Cow Ghee (Zero Vanaspati / Zero Oil)",
-    "ingredients": "Freshly Harvested Raw Rice Flour, Organic Sugarcane Jaggery (Bellam), Pure Desi Cow Ghee, Cardamom (Elachi).",
-    "shelfLife": "30 Days (Store in airtight steel/glass container)",
-    "weights": [
-      {
-        "size": "250g",
-        "price": 199,
-        "origPrice": 240
-      },
-      {
-        "size": "500g",
-        "price": 389,
-        "origPrice": 460
-      },
-      {
-        "size": "1kg",
-        "price": 749,
-        "origPrice": 890
-      }
-    ],
-    "pairing": "Best enjoyed warm or at room temperature during festive mornings and family gatherings."
-  },
-  {
-    "id": "nuvvulu-ariselu",
-    "title": "Nuvvula Ariselu",
-    "subtitle": "Sesame Crusted Jaggery Rice Flour Sweets",
-    "category": "pindi-vantalu",
-    "heat": "mild",
-    "heatScore": 0,
-    "rating": 4.9,
-    "reviewsCount": 380,
-    "badge": "Sesame Rich",
-    "image": "./Nuvvulu Ariselu.png",
-    "shortDesc": "Golden jaggery rice patties generously coated on both sides with fragrant toasted sesame seeds (nuvvulu), fried gently to achieve a nutty aroma and chewy soft center.",
-    "oilType": "Pure Desi Ghee & Cold-Pressed Groundnut Oil",
-    "ingredients": "Aged Raw Rice Flour, Dark Organic Jaggery, White Sesame Seeds (Nuvvulu), Cardamom, Pure Cow Ghee.",
-    "shelfLife": "30 Days",
-    "weights": [
-      {
-        "size": "250g",
-        "price": 149,
-        "origPrice": 175
-      },
-      {
-        "size": "500g",
-        "price": 289,
-        "origPrice": 340
-      },
-      {
-        "size": "1kg",
-        "price": 549,
-        "origPrice": 650
-      }
-    ],
-    "pairing": "Traditional festive sweet loaded with iron and calcium; wonderful with evening tea."
-  },
-  {
-    "id": "ariselu",
-    "title": "Ariselu",
-    "subtitle": "Classic Bellam Ariselu (Traditional Sankranti Sweet)",
-    "category": "pindi-vantalu",
-    "heat": "mild",
-    "heatScore": 0,
-    "rating": 4.8,
-    "reviewsCount": 350,
-    "badge": "Traditional Recipe",
-    "image": "./Ariselu.png",
-    "shortDesc": "Authentic Godavari-style traditional ariselu made with hand-pounded wet rice flour, aromatic jaggery syrup, and cardamom. Perfectly soft with crisp golden edges.",
-    "oilType": "Cold-Pressed Groundnut Oil & Pure Cow Ghee",
-    "ingredients": "Pounded Wet Rice Flour, Organic Jaggery (Bellam), Cardamom Powder, Desi Ghee, Pure Oil.",
-    "shelfLife": "30 Days",
-    "weights": [
-      {
-        "size": "250g",
         "price": 139,
-        "origPrice": 165
+        "origPrice": 160
       },
       {
         "size": "500g",
-        "price": 269,
-        "origPrice": 320
+        "price": 259,
+        "origPrice": 300
       },
       {
         "size": "1kg",
@@ -1083,7 +1015,7 @@ const PICKLE_PRODUCTS = [
         "origPrice": 590
       }
     ],
-    "pairing": "Nostalgic sweet to share with family or offer during traditional pujas."
+    "pairing": "Timeless evening tea-time snack, festive crunch, or mid-day savory snack."
   },
   {
     "id": "kobbari-ariselu",
@@ -1103,18 +1035,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 129,
-        "origPrice": 155
+        "price": 149,
+        "origPrice": 180
       },
       {
         "size": "500g",
-        "price": 239,
-        "origPrice": 285
+        "price": 299,
+        "origPrice": 360
       },
       {
         "size": "1kg",
-        "price": 449,
-        "origPrice": 535
+        "price": 579,
+        "origPrice": 690
       }
     ],
     "pairing": "Pairs delightfully with a glass of warm milk or filter coffee."
@@ -1142,13 +1074,13 @@ const PICKLE_PRODUCTS = [
       },
       {
         "size": "500g",
-        "price": 289,
-        "origPrice": 350
+        "price": 299,
+        "origPrice": 360
       },
       {
         "size": "1kg",
-        "price": 549,
-        "origPrice": 650
+        "price": 579,
+        "origPrice": 690
       }
     ],
     "pairing": "Essential energy & bone-strength nutrition for growing children, mothers, and elders."
@@ -1171,18 +1103,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 129,
-        "origPrice": 155
+        "price": 139,
+        "origPrice": 170
       },
       {
         "size": "500g",
-        "price": 239,
-        "origPrice": 285
+        "price": 259,
+        "origPrice": 310
       },
       {
         "size": "1kg",
-        "price": 449,
-        "origPrice": 535
+        "price": 499,
+        "origPrice": 590
       }
     ],
     "pairing": "Perfect tea-time sweet treat and celebratory dessert."
@@ -1205,18 +1137,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 139,
-        "origPrice": 165
+        "price": 149,
+        "origPrice": 180
       },
       {
         "size": "500g",
-        "price": 269,
-        "origPrice": 320
+        "price": 289,
+        "origPrice": 340
       },
       {
         "size": "1kg",
-        "price": 499,
-        "origPrice": 590
+        "price": 549,
+        "origPrice": 650
       }
     ],
     "pairing": "Fun, crunchy evening bite loved by children and nostalgia enthusiasts."
@@ -1239,18 +1171,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 149,
-        "origPrice": 175
+        "price": 159,
+        "origPrice": 190
       },
       {
         "size": "500g",
-        "price": 289,
-        "origPrice": 340
+        "price": 309,
+        "origPrice": 360
       },
       {
         "size": "1kg",
-        "price": 549,
-        "origPrice": 650
+        "price": 599,
+        "origPrice": 710
       }
     ],
     "pairing": "Crunchy sweet snack to satisfy sweet cravings anytime of the day."
@@ -1273,18 +1205,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 179,
+        "origPrice": 210
       },
       {
         "size": "500g",
-        "price": 319,
-        "origPrice": 380
+        "price": 339,
+        "origPrice": 400
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 710
+        "price": 649,
+        "origPrice": 770
       }
     ],
     "pairing": "The royal jewel of Diwali, Sankranti, and Ugadi festive platters."
@@ -1307,18 +1239,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 139,
-        "origPrice": 165
+        "price": 149,
+        "origPrice": 180
       },
       {
         "size": "500g",
-        "price": 269,
-        "origPrice": 320
+        "price": 289,
+        "origPrice": 340
       },
       {
         "size": "1kg",
-        "price": 499,
-        "origPrice": 590
+        "price": 549,
+        "origPrice": 650
       }
     ],
     "pairing": "Traditional teatime treat with a delightful sweet nutty interior."
@@ -1341,18 +1273,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 179,
+        "origPrice": 210
       },
       {
         "size": "500g",
-        "price": 319,
-        "origPrice": 380
+        "price": 339,
+        "origPrice": 400
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 710
+        "price": 649,
+        "origPrice": 770
       }
     ],
     "pairing": "Daily wholesome health ball for all ages, winter warmth, and festive vitality."
@@ -1375,18 +1307,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 129,
-        "origPrice": 155
+        "price": 139,
+        "origPrice": 170
       },
       {
         "size": "500g",
-        "price": 239,
-        "origPrice": 285
+        "price": 259,
+        "origPrice": 310
       },
       {
         "size": "1kg",
-        "price": 449,
-        "origPrice": 535
+        "price": 499,
+        "origPrice": 590
       }
     ],
     "pairing": "Unique Godavari-style heritage delicacy to rediscover lost flavors."
@@ -1409,18 +1341,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 129,
-        "origPrice": 155
+        "price": 139,
+        "origPrice": 170
       },
       {
         "size": "500g",
-        "price": 239,
-        "origPrice": 285
+        "price": 259,
+        "origPrice": 310
       },
       {
         "size": "1kg",
-        "price": 449,
-        "origPrice": 535
+        "price": 499,
+        "origPrice": 590
       }
     ],
     "pairing": "Mouthwatering traditional treat ideal for temple offerings and nostalgic snacking."
@@ -1443,18 +1375,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 249,
-        "origPrice": 299
+        "price": 269,
+        "origPrice": 320
       },
       {
         "size": "500g",
-        "price": 489,
-        "origPrice": 590
+        "price": 519,
+        "origPrice": 630
       },
       {
         "size": "1kg",
-        "price": 949,
-        "origPrice": 1150
+        "price": 999,
+        "origPrice": 1210
       }
     ],
     "pairing": "Guilt-free morning power snack, athlete boost, and premium gift hamper choice."
@@ -1477,8 +1409,8 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 239,
-        "origPrice": 285
+        "price": 289,
+        "origPrice": 340
       },
       {
         "size": "500g",
@@ -1749,18 +1681,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 179,
-        "origPrice": 215
+        "price": 189,
+        "origPrice": 230
       },
       {
         "size": "500g",
-        "price": 339,
-        "origPrice": 410
+        "price": 349,
+        "origPrice": 420
       },
       {
         "size": "1kg",
-        "price": 649,
-        "origPrice": 780
+        "price": 669,
+        "origPrice": 800
       }
     ],
     "pairing": "Mix with steaming hot rice and a generous spoon of melted desi cow ghee, or sprinkle over hot idlis and dosas."
@@ -1783,18 +1715,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 129,
-        "origPrice": 155
+        "price": 139,
+        "origPrice": 170
       },
       {
         "size": "500g",
-        "price": 239,
-        "origPrice": 285
+        "price": 249,
+        "origPrice": 300
       },
       {
         "size": "1kg",
-        "price": 449,
-        "origPrice": 540
+        "price": 469,
+        "origPrice": 560
       }
     ],
     "pairing": "The classic 'first bite' of every South Indian meal: hot rice + Kandi Podi + dollop of pure golden cow ghee."
@@ -1817,18 +1749,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 169,
+        "origPrice": 200
       },
       {
         "size": "500g",
-        "price": 309,
-        "origPrice": 370
+        "price": 319,
+        "origPrice": 380
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 720
+        "price": 619,
+        "origPrice": 740
       }
     ],
     "pairing": "Divine when sprinkled over hot ghee dosas, uttappams, upma, or mixed with curd rice and egg omelettes."
@@ -1851,18 +1783,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 169,
+        "origPrice": 200
       },
       {
         "size": "500g",
-        "price": 309,
-        "origPrice": 370
+        "price": 319,
+        "origPrice": 380
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 720
+        "price": 619,
+        "origPrice": 740
       }
     ],
     "pairing": "Incredible with piping hot idlis, crispy ghee dosas, upma, or mixed with hot steamed rice and melted desi ghee."
@@ -1885,18 +1817,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 169,
+        "origPrice": 200
       },
       {
         "size": "500g",
-        "price": 309,
-        "origPrice": 370
+        "price": 319,
+        "origPrice": 380
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 720
+        "price": 619,
+        "origPrice": 740
       }
     ],
     "pairing": "Traditional postpartum & wellness staple; heavenly over hot rice with cow ghee, jowar rotis, or dosas."
@@ -1919,8 +1851,8 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 169,
+        "origPrice": 200
       },
       {
         "size": "500g",
@@ -1929,8 +1861,8 @@ const PICKLE_PRODUCTS = [
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 720
+        "price": 619,
+        "origPrice": 740
       }
     ],
     "pairing": "Daily superfood boost: mix 1 spoonful into hot rice, sprinkle over curd rice, oatmeal, or breakfast rotis."
@@ -1953,18 +1885,18 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 169,
+        "origPrice": 200
       },
       {
         "size": "500g",
-        "price": 309,
-        "origPrice": 370
+        "price": 319,
+        "origPrice": 380
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 720
+        "price": 619,
+        "origPrice": 740
       }
     ],
     "pairing": "Sprinkle 1-2 spoons over potato fry, bendakaya fry, dal, or egg burji in the last 2 minutes of cooking for unbeatable aroma."
@@ -1987,8 +1919,8 @@ const PICKLE_PRODUCTS = [
     "weights": [
       {
         "size": "250g",
-        "price": 159,
-        "origPrice": 190
+        "price": 169,
+        "origPrice": 200
       },
       {
         "size": "500g",
@@ -1997,8 +1929,8 @@ const PICKLE_PRODUCTS = [
       },
       {
         "size": "1kg",
-        "price": 599,
-        "origPrice": 720
+        "price": 619,
+        "origPrice": 740
       }
     ],
     "pairing": "The gold standard for preparing authentic Avakaya, Tomato pachadi, Usirikaya, or instant dosakaya pachadi at home."
@@ -2035,15 +1967,15 @@ const PAIRING_DATA = {
   },
   "festive-thali": {
     badge: "Festival Heritage",
-    title: "Grand Festive Feast & Pure Ghee Ariselu",
-    quote: "No celebration is complete without Ammamma's Neti Ariselu and Sunnundalu. Lavish cow ghee and organic jaggery melting in your mouth.",
-    img: "./Ghee Ariselu.png",
+    title: "Grand Festive Feast & Kobbari Ariselu",
+    quote: "No celebration is complete without Ammamma's Kobbari Ariselu and Sunnundalu. Lavish cow ghee and organic jaggery melting in your mouth.",
+    img: "./Kobbari Ariselu.png",
     features: [
-      "Signature Pairing: Neti / Ghee Ariselu & Bellam Sunnundalu",
+      "Signature Pairing: Kobbari Ariselu & Bellam Sunnundalu",
       "Flavor Profile: Pure Cow Ghee, Bellam Sweetness & Cardamom Warmth",
       "Pro Tip: Warm slightly on a tawa for that fresh-made village aroma"
     ],
-    productId: "ghee-ariselu"
+    productId: "kobbari-ariselu"
   },
   "tea-crunch": {
     badge: "Evening Chai Crunch",
@@ -2089,6 +2021,14 @@ try {
   const savedCart = localStorage.getItem("homedelights_cart");
   if (savedCart) {
     AppState.cart = JSON.parse(savedCart);
+    // Drop saved items that are no longer sold
+    AppState.cart = AppState.cart.filter((entry) => PICKLE_PRODUCTS.some((p) => p.id === entry.id));
+    // Re-price saved items so returning customers always get the current menu prices
+    AppState.cart.forEach((entry) => {
+      const product = PICKLE_PRODUCTS.find((p) => p.id === entry.id);
+      const weight = product?.weights.find((w) => w.size === entry.size);
+      if (weight) entry.price = weight.price;
+    });
   }
 } catch (e) {
   console.warn("Storage not accessible:", e);
@@ -2131,8 +2071,6 @@ const cartItemsList = document.getElementById("cartItemsList");
 const cartSubtotal = document.getElementById("cartSubtotal");
 const cartDeliveryCharge = document.getElementById("cartDeliveryCharge");
 const cartTotal = document.getElementById("cartTotal");
-const shippingProgressText = document.getElementById("shippingProgressText");
-const shippingProgressFill = document.getElementById("shippingProgressFill");
 const whatsappCheckoutBtn = document.getElementById("whatsappCheckoutBtn");
 const callOrderBtn = document.getElementById("callOrderBtn");
 
@@ -2259,7 +2197,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 const TRANSLATIONS = {
   en: {
-    heritage_quote: "Food in an Indian home is an emotion of warmth and memory. From sun-matured Avakaya and pure ghee Ariselu to crispy Chekkalu and stone-pounded Kandi Podi, every recipe carries Ammamma's lifelong love.",
+    heritage_quote: "Food in an Indian home is an emotion of warmth and memory. From sun-matured Avakaya and Kobbari Ariselu to crispy Chekkalu and stone-pounded Kandi Podi, every recipe carries Ammamma's lifelong love.",
     heritage_author: "— Ammamma (Home Delights - Inti Ruchulu)",
     heritage_tag: "UNTOUCHED BY FACTORY SHORTCUTS",
     heritage_title: "Ammamma's 4 Sacred Kitchen Rituals",
@@ -2267,7 +2205,7 @@ const TRANSLATIONS = {
     step_1_title: "Sun-Cured In Porcelain Martabans (Pickles)",
     step_1_desc: "Farmer-procured raw green mangoes, native sour gongura, and tender country meats matured naturally in stone jars under golden sun with wood-pressed oils.",
     step_2_title: "Pure Desi Cow Ghee & Bellam (Pindi Vantalu)",
-    step_2_desc: "Our traditional sweets—Ariselu, Sunnundalu, Putharekulu, and Bobbatlu—are crafted with 100% pure desi cow ghee, aged rice flour, and organic sugarcane jaggery.",
+    step_2_desc: "Our traditional sweets—Kobbari Ariselu, Sunnundalu, Putharekulu, and Bobbatlu—are crafted with 100% pure desi cow ghee, aged rice flour, and organic sugarcane jaggery.",
     step_3_title: "Wood-Pressed Oils & Brass Moulds (Hot Snacks)",
     step_3_desc: "Hand-pressed Jantikalu, Chekkalu, and spiced Masala Nuts fried golden in cold-pressed groundnut oil. Zero palm oil, zero dalda, pure authentic crunch.",
     step_4_title: "Stone Mortar & Pestle Pounding (Podis & Karams)",
@@ -2296,7 +2234,7 @@ const TRANSLATIONS = {
     faq_q1: "What is the shelf life of our pickles, sweets, snacks, and podis?",
     faq_a1: "Every category is prepared naturally without chemical preservatives:<br>• <strong>Veg & Non-Veg Pickles:</strong> 6 to 12 Months (sun-cured with natural sea salt and cold-pressed oil; keep clean dry spoon).<br>• <strong>Pindi Vantalu & Sweets:</strong> 25 to 45 Days (Dry Fruits Putharekulu: 30 days in airtight box; Bobbatlu: 7-10 days).<br>• <strong>Hot Snacks:</strong> 45 Days in airtight containers.<br>• <strong>Podis & Karams:</strong> 4 to 6 Months (store in cool dry glass or steel jars).",
     faq_q2: "What oils and fats do you use in preparation?",
-    faq_a2: "We use <strong>100% Pure Desi Cow Ghee</strong> for Pindi Vantalu (Ariselu, Sunnundalu, Putharekulu, Bobbatlu, Kajjikayalu) and <strong>wood-pressed (Kachi Ghani) sesame and groundnut oils</strong> for our pickles and hot snacks. We NEVER use cheap palm oil, dalda, vanaspati, or artificial food chemicals.",
+    faq_a2: "We use <strong>100% Pure Desi Cow Ghee</strong> for Pindi Vantalu (Kobbari Ariselu, Sunnundalu, Putharekulu, Bobbatlu, Kajjikayalu) and <strong>wood-pressed (Kachi Ghani) sesame and groundnut oils</strong> for our pickles and hot snacks. We NEVER use cheap palm oil, dalda, vanaspati, or artificial food chemicals.",
     faq_q3: "How are orders safely packed to prevent breakage and maintain freshness?",
     faq_a3: "Pickles are packed in leak-proof jars with induction seals; Pindi Vantalu and Hot Snacks are heat-sealed in food-grade moisture-barrier pouches and rigid outer boxes; Podis are sealed in aroma-lock packs. Everything is cushioned with biodegradable transit packaging.",
     faq_q4: "Can I order directly through WhatsApp?",
@@ -2307,7 +2245,7 @@ const TRANSLATIONS = {
     faq_a6: "Yes, we do special international courier consignments via DHL and FedEx Express with vacuum-sealed travel packs and customs clearances. Contact us on WhatsApp for international shipping rates.",
     news_tag: "NEVER MISS A HARVEST",
     news_title: "Join Ammamma's Inti Ruchulu Club",
-    news_desc: "Get notified when fresh seasonal batches of festive Ariselu, special seasonal pickles, and stone-ground podis drop.",
+    news_desc: "Get notified when fresh seasonal batches of festive Kobbari Ariselu, special seasonal pickles, and stone-ground podis drop.",
     news_btn: "Join Club",
     news_disclaimer: "Zero spam. Just delicious homemade food updates once a month.",
     footer_about: "Restoring pure, nostalgic flavors to modern dining tables. Authentic traditional homemade Veg & Non-Veg Pickles, 100% Pure Ghee Pindi Vantalu, Crispy Hot Snacks, and Stone-Ground Podis crafted with Ammamma's ancestral recipes, cold-pressed oils, and farm-fresh ingredients.",
@@ -2329,20 +2267,20 @@ const TRANSLATIONS = {
     foot_copyright: "HOME DELIGHTS - INTI RUCHULU (AMMAMMA SPECIAL). All Rights Reserved.",
 
     announcement_badge: "FRESH BATCH",
-    announcement_text: "Authentic Pickles, Pure Ghee Pindi Vantalu, Hot Snacks & Podis! <strong>Free Delivery above ₹1199</strong>",
+    announcement_text: "Authentic Pickles, Pure Ghee Pindi Vantalu, Hot Snacks & Podis!",
     nav_home: "Home",
-    nav_menu: "Our Menu (54)",
+    nav_menu: "Our Menu (52)",
     nav_kitchen: "Ammamma's Kitchen",
     nav_pairing: "Pairing Guide",
     nav_reviews: "Reviews",
     nav_faq: "FAQ",
     order_via_chat: "Order via Chat",
     brand_sub: "INTI RUCHULU • AMMAMMA SPECIAL",
-    search_placeholder: "Search fish, mutton, avakaya, gongura, ariselu, chekkalu, kandi podi, velluli karam...",
+    search_placeholder: "Search fish, mutton, avakaya, gongura, kobbari ariselu, chekkalu, kandi podi, velluli karam...",
 
     hero_pill: "HOME DELIGHTS • INTI RUCHULU • AMMAMMA SPECIAL",
     hero_title: "Authentic Inti Ruchulu. <span class=\"title-highlight\">Pickles, Pure Ghee Pindi Vantalu, Snacks & Podis.</span>",
-    hero_btn_menu: "Explore The Menu (54 Delights)",
+    hero_btn_menu: "Explore The Menu (52 Delights)",
     hero_btn_heritage: "Ammamma's Kitchen Secrets",
     hero_metric_1: "15,800+ Delicacies Delivered",
     top_cat_title: "Top Categories",
@@ -2352,7 +2290,7 @@ const TRANSLATIONS = {
     hero_metric_3: "Chemical Preservatives",
 
     trust_1_title: "100% Pure Desi Cow Ghee",
-    trust_1_desc: "Ariselu, Sunnundalu, Putharekulu & Bobbatlu made with pure cow ghee & bellam",
+    trust_1_desc: "Kobbari Ariselu, Sunnundalu, Putharekulu & Bobbatlu made with pure cow ghee & bellam",
     trust_2_title: "Sun-Cured In Martabans",
     trust_2_desc: "Traditional porcelain jars for natural slow fermentation and deep flavor",
     trust_3_title: "Stone-Pounded Podis",
@@ -2363,10 +2301,10 @@ const TRANSLATIONS = {
     catalog_tag: "THE ARTISANAL PANTRY",
     catalog_title: "Fresh Small-Batch Delights",
     catalog_desc: "Authentic Veg Pickles, Non-Veg Pickles, Traditional Pindi Vantalu, Hot Snacks, and Stone-Ground Podis. Handcrafted with Ammamma's heritage recipes and delivered fresh to your doorstep.",
-    cat_all: "All Delights (54)",
-    cat_veg: "Veg Pickles (13)",
+    cat_all: "All Delights (52)",
+    cat_veg: "Veg Pickles (14)",
     cat_nonveg: "Non-Veg Pickles (10)",
-    cat_sweets: "Pindi Vantalu (18)",
+    cat_sweets: "Pindi Vantalu (15)",
     cat_snacks: "Hot Snacks (5)",
     cat_podis: "Podis (8)",
 
@@ -2382,7 +2320,7 @@ const TRANSLATIONS = {
     sort_rating: "Customer Rating",
     results_count: "Showing {count} of {total} authentic delicacies",
     no_results_title: "No matching delicacies found!",
-    no_results_desc: "Try searching for \"Chekkalu\", \"Palli Karam\", \"Kandi Podi\", \"Curry Karam\", \"Ariselu\", or \"Chicken\".",
+    no_results_desc: "Try searching for \"Chekkalu\", \"Palli Karam\", \"Kandi Podi\", \"Curry Karam\", \"Kobbari Ariselu\", or \"Chicken\".",
     reset_filters: "Reset All Filters",
 
     add_jar: "Add Jar",
@@ -2391,8 +2329,6 @@ const TRANSLATIONS = {
     quick_view: "Quick View",
 
     cart_title: "Ammamma's Delights Box",
-    cart_free_delivery: "Free Delivery applied on orders above ₹1199!",
-    cart_add_for_free: "Add ₹{amount} more for FREE Delivery",
     cart_subtotal: "Delicacies Subtotal:",
     cart_delivery: "Standard Packing & Delivery:",
     cart_total: "Total Payable:",
@@ -2411,7 +2347,7 @@ const TRANSLATIONS = {
   },
 
   te: {
-    heritage_quote: "భారతీయ ఇంట భోజనం అంటే కేవలం ఆకలి తీర్చడం కాదు, అదొక అమూల్యమైన ప్రేమ, జ్ఞాపకం. ఎండలో ఊరిన ఆవకాయ, నెయ్యి అరిసెల నుండి కరకరలాడే చెక్కలు, రోట్లో దంచిన కందిపొడి వరకు ప్రతి వంటకం అమ్మమ్మ తరాల ప్రేమానురాగాలను మోసుకొస్తుంది.",
+    heritage_quote: "భారతీయ ఇంట భోజనం అంటే కేవలం ఆకలి తీర్చడం కాదు, అదొక అమూల్యమైన ప్రేమ, జ్ఞాపకం. ఎండలో ఊరిన ఆవకాయ, కొబ్బరి అరిసెల నుండి కరకరలాడే చెక్కలు, రోట్లో దంచిన కందిపొడి వరకు ప్రతి వంటకం అమ్మమ్మ తరాల ప్రేమానురాగాలను మోసుకొస్తుంది.",
     heritage_author: "— అమ్మమ్మ (హోమ్ డిలైట్స్ - ఇంటి రుచులు)",
     heritage_tag: "ఫ్యాక్టరీ రసాయనాలు లేని పవిత్రత",
     heritage_title: "అమ్మమ్మ 4 పవిత్ర వంటింటి సూత్రాలు",
@@ -2419,7 +2355,7 @@ const TRANSLATIONS = {
     step_1_title: "జాడీలలో సహజంగా ఊరినవి (పచ్చళ్ళు)",
     step_1_desc: "రైతుల నుండి సేకరించిన పచ్చి మామిడికాయలు, దేశవాళీ గోంగూర, తాజా నాటు మాంసాలు జాడీలలో గానుగ నూనెలతో ఎండలో సహజంగా ఊరబెట్టబడతాయి.",
     step_2_title: "స్వచ్ఛమైన ఆవు నెయ్యి & తాటి బెల్లం (పిండి వంటలు)",
-    step_2_desc: "మా సంప్రదాయ పిండి వంటలు—అరిసెలు, సున్నుండలు, పూతరేకులు, బొబ్బట్లు—100% స్వచ్ఛమైన ఆవు నెయ్యి, పాత బియ్యప్పిండి మరియు తాటి బెల్లంతో మాత్రమే తయారు చేస్తాము.",
+    step_2_desc: "మా సంప్రదాయ పిండి వంటలు—కొబ్బరి అరిసెలు, సున్నుండలు, పూతరేకులు, బొబ్బట్లు—100% స్వచ్ఛమైన ఆవు నెయ్యి, పాత బియ్యప్పిండి మరియు తాటి బెల్లంతో మాత్రమే తయారు చేస్తాము.",
     step_3_title: "గానుగ నూనె & ఇత్తడి గొట్టాలు (హాట్ స్నాక్స్)",
     step_3_desc: "చేతితో తిప్పిన జంతికలు, చెక్కలు, మసాలా నట్స్ స్వచ్ఛమైన వేరుశనగ గానుగ నూనెలో వేయిస్తాము. పామాయిల్ లేదు, డాల్డా లేదు, అచ్చమైన కరకరలాడే రుచి.",
     step_4_title: "రోట్లో దంచిన పొడులు (కారప్పొడులు)",
@@ -2448,7 +2384,7 @@ const TRANSLATIONS = {
     faq_q1: "పచ్చళ్ళు, పిండి వంటలు, స్నాక్స్ మరియు పొడుల నిల్వ కాలం ఎంత?",
     faq_a1: "రసాయన ప్రిజర్వేటివ్‌లు లేకుండా సహజ పద్ధతిలో నిల్వ ఉంటాయి:<br>• <strong>శాకాహార & మాంసాహార పచ్చళ్ళు:</strong> 6 నుండి 12 నెలలు (సహజ సముద్రపు ఉప్పు, గానుగ నూనెలో ఊరినవి; ఎల్లప్పుడూ పొడి చెంచా వాడండి).<br>• <strong>పిండి వంటలు & స్వీట్లు:</strong> 25 నుండి 45 రోజులు (పూతరేకులు: గాలి చొరబడని డబ్బాలో 30 రోజులు; బొబ్బట్లు: 7-10 రోజులు).<br>• <strong>హాట్ స్నాక్స్:</strong> గాలి చొరబడని డబ్బాలో 45 రోజులు.<br>• <strong>కారప్పొడులు:</strong> 4 నుండి 6 నెలలు (గాజు లేదా స్టీల్ సీసాలలో నిల్వ చేయండి).",
     faq_q2: "తయారీలో ఎలాంటి నూనెలు మరియు నెయ్యి ఉపయోగిస్తారు?",
-    faq_a2: "పిండి వంటలకు (అరిసెలు, సున్నుండలు, పూతరేకులు, బొబ్బట్లు, కజ్జికాయలు) <strong>100% స్వచ్ఛమైన దేశీ ఆవు నెయ్యి</strong> మాత్రమే వాడతాము. పచ్చళ్ళు మరియు స్నాక్స్‌కు <strong>చెక్క గానుగ నువ్వుల నూనె మరియు వేరుశనగ నూనె</strong> వాడతాము. పామాయిల్, డాల్డా, వనస్పతి లేదా కృత్రిమ రసాయనాలు అస్సలు ఉపయోగించము.",
+    faq_a2: "పిండి వంటలకు (కొబ్బరి అరిసెలు, సున్నుండలు, పూతరేకులు, బొబ్బట్లు, కజ్జికాయలు) <strong>100% స్వచ్ఛమైన దేశీ ఆవు నెయ్యి</strong> మాత్రమే వాడతాము. పచ్చళ్ళు మరియు స్నాక్స్‌కు <strong>చెక్క గానుగ నువ్వుల నూనె మరియు వేరుశనగ నూనె</strong> వాడతాము. పామాయిల్, డాల్డా, వనస్పతి లేదా కృత్రిమ రసాయనాలు అస్సలు ఉపయోగించము.",
     faq_q3: "పార్సెల్స్ పగలకుండా మరియు తాజాగా ఉండేలా ఎలా ప్యాక్ చేస్తారు?",
     faq_a3: "పచ్చళ్ళు ఇండక్షన్ సీలింగ్‌తో లీక్-ప్రూఫ్ సీసాలలో ప్యాక్ చేయబడతాయి; పిండి వంటలు మరియు స్నాక్స్ ఫుడ్-గ్రేడ్ మాయిశ్చర్-బారియర్ పౌచ్‌లలో వ్యాక్యూమ్ సీల్ చేయబడతాయి; పొడులు సువాసన నిలిచేలా సీల్ చేయబడతాయి. ప్రయాణంలో దెబ్బతినకుండా బయోడిగ్రేడబుల్ బఫరింగ్ బాక్సులలో భద్రంగా పంపుతాము.",
     faq_q4: "నేరుగా వాట్సాప్ ద్వారా ఆర్డర్ చేయవచ్చా?",
@@ -2459,7 +2395,7 @@ const TRANSLATIONS = {
     faq_a6: "అవును! మేము DHL మరియు FedEx ఎక్స్‌ప్రెస్ ద్వారా వాక్యూమ్-సీల్డ్ ట్రావెల్ ప్యాకింగ్‌తో అంతర్జాతీయ కొరియర్ సౌకర్యాన్ని అందిస్తున్నాము. విదేశీ షిప్పింగ్ ఛార్జీల కోసం మాకు వాట్సాప్‌లో సందేశం పంపండి.",
     news_tag: "తాజా బ్యాచ్ అప్‌డేట్స్",
     news_title: "అమ్మమ్మ ఇంటి రుచులు క్లబ్‌లో చేరండి",
-    news_desc: "పండుగ అరిసెలు, స్పెషల్ పచ్చళ్ళు మరియు తాజా రోటి పొడులు తయారైన వెంటనే సమాచారం పొందండి.",
+    news_desc: "పండుగ కొబ్బరి అరిసెలు, స్పెషల్ పచ్చళ్ళు మరియు తాజా రోటి పొడులు తయారైన వెంటనే సమాచారం పొందండి.",
     news_btn: "క్లబ్‌లో చేరండి",
     news_disclaimer: "ఎలాంటి స్పామ్ ఉండదు. నెలకు ఒకసారి మాత్రమే అమూల్యమైన అప్‌డేట్స్.",
     footer_about: "తరతరాల నాటి స్వచ్ఛమైన, అమృతతుల్యమైన రుచులను మీ భోజన బల్లపైకి తెస్తున్నాము. 100% ఆవు నెయ్యి పిండి వంటలు, గానుగ నూనె పచ్చళ్ళు, కరకరలాడే స్నాక్స్ మరియు రోట్లో దంచిన పొడులు అమ్మమ్మ చేతివంటతో సిద్ధం.",
@@ -2481,20 +2417,20 @@ const TRANSLATIONS = {
     foot_copyright: "హోమ్ డిలైట్స్ - ఇంటి రుచులు (అమ్మమ్మ స్పెషల్). సర్వ హక్కులు ప్రత్యేకించబడ్డాయి.",
 
     announcement_badge: "తాజా బ్యాచ్",
-    announcement_text: "సాంప్రదాయ పచ్చళ్ళు, స్వచ్ఛమైన నెయ్యి పిండి వంటలు, హాట్ స్నాక్స్ & పొడులు! <strong>₹1199 పైబడిన ఆర్డర్లపై ఉచిత డెలివరీ</strong>",
+    announcement_text: "సాంప్రదాయ పచ్చళ్ళు, స్వచ్ఛమైన నెయ్యి పిండి వంటలు, హాట్ స్నాక్స్ & పొడులు!",
     nav_home: "హోమ్",
-    nav_menu: "మా మెనూ (54)",
+    nav_menu: "మా మెనూ (52)",
     nav_kitchen: "అమ్మమ్మ వంటిల్లు",
     nav_pairing: "రుచుల గైడ్",
     nav_reviews: "సమీక్షలు",
     nav_faq: "సందేహాలు",
     order_via_chat: "చాట్ ద్వారా ఆర్డర్",
     brand_sub: "ఇంటి రుచులు • అమ్మమ్మ స్పెషల్",
-    search_placeholder: "ఆవకాయ, గోంగూర, చికెన్, రొయ్యలు, అరిసెలు, సున్నుండలు, చెక్కలు, కందిపొడి వెతకండి...",
+    search_placeholder: "ఆవకాయ, గోంగూర, చికెన్, రొయ్యలు, కొబ్బరి అరిసెలు, సున్నుండలు, చెక్కలు, కందిపొడి వెతకండి...",
 
     hero_pill: "హోమ్ డిలైట్స్ • ఇంటి రుచులు • అమ్మమ్మ స్పెషల్",
     hero_title: "అచ్చమైన ఇంటి రుచులు. <span class=\"title-highlight\">పచ్చళ్ళు, స్వచ్ఛమైన నెయ్యి పిండి వంటలు, స్నాక్స్ & పొడులు.</span>",
-    hero_btn_menu: "మెనూ చూడండి (54 రుచులు)",
+    hero_btn_menu: "మెనూ చూడండి (52 రుచులు)",
     hero_btn_heritage: "అమ్మమ్మ వంటింటి రహస్యాలు",
     hero_metric_1: "15,800+ ఆర్డర్లు చేరాయి",
     top_cat_title: "ముఖ్య విభాగాలు",
@@ -2504,7 +2440,7 @@ const TRANSLATIONS = {
     hero_metric_3: "రసాయన ప్రిజర్వేటివ్‌లు లేవు",
 
     trust_1_title: "100% స్వచ్ఛమైన ఆవు నెయ్యి",
-    trust_1_desc: "స్వచ్ఛమైన ఆవు నెయ్యి & తాటి బెల్లంతో చేసిన అరిసెలు, సున్నుండలు, పూతరేకులు & బొబ్బట్లు",
+    trust_1_desc: "స్వచ్ఛమైన ఆవు నెయ్యి & తాటి బెల్లంతో చేసిన కొబ్బరి అరిసెలు, సున్నుండలు, పూతరేకులు & బొబ్బట్లు",
     trust_2_title: "జాడీలలో సహజంగా ఊరినవి",
     trust_2_desc: "సహజమైన రుచి మరియు నిల్వ కోసం సాంప్రదాయ జాడీలలో చేసిన ఊరగాయలు",
     trust_3_title: "రోట్లో దంచిన కారప్పొడులు",
@@ -2515,10 +2451,10 @@ const TRANSLATIONS = {
     catalog_tag: "సాంప్రదాయ వంటిల్లు",
     catalog_title: "తాజా చేతివంటల రుచులు",
     catalog_desc: "శాకాహార, మాంసాహార పచ్చళ్ళు, సంప్రదాయ పిండి వంటలు, కరకరలాడే స్నాక్స్, ఘుమఘుమలాడే పొడులు. అమ్మమ్మ చేతివంటతో నేరుగా మీ ఇంటికి.",
-    cat_all: "అన్నీ (54)",
-    cat_veg: "శాకాహార పచ్చళ్ళు (13)",
+    cat_all: "అన్నీ (52)",
+    cat_veg: "శాకాహార పచ్చళ్ళు (14)",
     cat_nonveg: "మాంసాహార పచ్చళ్ళు (10)",
-    cat_sweets: "పిండి వంటలు (18)",
+    cat_sweets: "పిండి వంటలు (15)",
     cat_snacks: "హాట్ స్నాక్స్ (5)",
     cat_podis: "కారప్పొడులు (8)",
 
@@ -2534,7 +2470,7 @@ const TRANSLATIONS = {
     sort_rating: "కస్టమర్ రేటింగ్",
     results_count: "మొత్తం {total} రుచులలో {count} కనిపిస్తున్నాయి",
     no_results_title: "వంటకాలు ఏవీ సరిపోలలేదు!",
-    no_results_desc: "చెక్కలు, పల్లీ కారం, కందిపొడి, అరిసెలు, చికెన్ లేదా ఆవకాయ అని వెతికి ప్రయత్నించండి.",
+    no_results_desc: "చెక్కలు, పల్లీ కారం, కందిపొడి, కొబ్బరి అరిసెలు, చికెన్ లేదా ఆవకాయ అని వెతికి ప్రయత్నించండి.",
     reset_filters: "అన్ని ఫిల్టర్లను రీసెట్ చేయండి",
 
     add_jar: "జాడీ ఆర్డర్ చేయండి",
@@ -2543,8 +2479,6 @@ const TRANSLATIONS = {
     quick_view: "వివరాలు",
 
     cart_title: "అమ్మమ్మ బుట్ట (కార్ట్)",
-    cart_free_delivery: "₹1199 పైబడిన ఆర్డర్‌లపై ఉచిత డెలివరీ వర్తించింది!",
-    cart_add_for_free: "ఉచిత డెలివరీ కోసం మరో ₹{amount} విలువైనవి జోడించండి",
     cart_subtotal: "వంటకాల మొత్తం:",
     cart_delivery: "ప్యాకింగ్ & డెలివరీ ఛార్జీ:",
     cart_total: "మొత్తం చెల్లించవలసినది:",
@@ -2563,7 +2497,7 @@ const TRANSLATIONS = {
   },
 
   hi: {
-    heritage_quote: "भारतीय घर में भोजन केवल पेट भरने का साधन नहीं, बल्कि परिवार के प्यार और यादों का एहसास है। धूप में पके आवकाया और शुद्ध घी के अरिसेलु से लेकर कुरकुरी चेक्कलु और सिलबट्टे पर पिसी कंदी पोडी तक, हर व्यंजन में दादी मां का सच्चा आशीर्वाद शामिल है।",
+    heritage_quote: "भारतीय घर में भोजन केवल पेट भरने का साधन नहीं, बल्कि परिवार के प्यार और यादों का एहसास है। धूप में पके आवकाया और नारियल अरिसेलु से लेकर कुरकुरी चेक्कलु और सिलबट्टे पर पिसी कंदी पोडी तक, हर व्यंजन में दादी मां का सच्चा आशीर्वाद शामिल है।",
     heritage_author: "— दादी मां (होम डिलाइट्स - घर का स्वाद)",
     heritage_tag: "फैक्ट्री रसायनों से मुक्त शुद्धता",
     heritage_title: "दादी मां के 4 स्वर्णिम नियम",
@@ -2571,7 +2505,7 @@ const TRANSLATIONS = {
     step_1_title: "चीनी मिट्टी के मर्तबान में धूप में पके (अचार)",
     step_1_desc: "किसानों से लाए गए कच्चे आम, खट्टी गोंगुरा और ताजा मांस को चीनी मिट्टी के मर्तबान में कच्ची घानी तेल के साथ प्राकृतिक धूप में पकाया जाता है।",
     step_2_title: "शुद्ध देसी गाय का घी और गुड़ (मिठाइयां)",
-    step_2_desc: "हमारे पारंपरिक व्यंजन—अरिसेलु, सुन्नुंडालु, पूथारेकुलु और बोब्बटलू—100% शुद्ध देसी गाय के घी, पुराने चावल के आटे और देसी गुड़ से ही बनाए जाते हैं।",
+    step_2_desc: "हमारे पारंपरिक व्यंजन—नारियल अरिसेलु, सुन्नुंडालु, पूथारेकुलु और बोब्बटलू—100% शुद्ध देसी गाय के घी, पुराने चावल के आटे और देसी गुड़ से ही बनाए जाते हैं।",
     step_3_title: "कच्ची घानी तेल और पीतल के सांचे (कुरकुरे नमकीन)",
     step_3_desc: "हाथ से बनी जंतिकालु, चेक्कलु और मसाला नट्स को मूंगफली के कच्ची घानी तेल में तला जाता है। पाम ऑयल और डालडा से पूरी तरह मुक्त।",
     step_4_title: "सिलबट्टे पर कुटी हुई ताजी पोडी (मसाले)",
@@ -2600,7 +2534,7 @@ const TRANSLATIONS = {
     faq_q1: "अचार, मिठाइयों, नमकीन और पोडी की शेल्फ लाइफ कितनी है?",
     faq_a1: "सभी उत्पाद बिना किसी रासायनिक प्रिजर्वेटिव के प्राकृतिक रूप से तैयार किए जाते हैं:<br>• <strong>शाकाहारी व मांसाहारी अचार:</strong> 6 से 12 महीने (समुद्री नमक और कच्ची घानी तेल में धूप में पके; हमेशा सूखी चम्मच का उपयोग करें)।<br>• <strong>पारंपरिक मिठाइयां:</strong> 25 से 45 दिन (पूथारेकुलु: एयरटाइट डिब्बे में 30 दिन; बोब्बटलू: 7-10 दिन)।<br>• <strong>कुरकुरे नमकीन:</strong> एयरटाइट डिब्बे में 45 दिन।<br>• <strong>पोडी मसाले:</strong> 4 से 6 महीने (कांच या स्टील के जार में रखें)।",
     faq_q2: "तैयारी में कौन से तेल और घी का उपयोग किया जाता है?",
-    faq_a2: "मिठाइयों (अरिसेलु, सुन्नुंडालु, पूथारेकुलु, बोब्बटलू, कज्जिकायालु) के लिए हम केवल <strong>100% शुद्ध देसी गाय का घी</strong> उपयोग करते हैं। अचार और नमकीन के लिए <strong>कच्ची घानी तिल और मूंगफली का तेल</strong> इस्तेमाल किया जाता है। पाम ऑयल, डालडा या वनस्पति का उपयोग कभी नहीं किया जाता।",
+    faq_a2: "मिठाइयों (नारियल अरिसेलु, सुन्नुंडालु, पूथारेकुलु, बोब्बटलू, कज्जिकायालु) के लिए हम केवल <strong>100% शुद्ध देसी गाय का घी</strong> उपयोग करते हैं। अचार और नमकीन के लिए <strong>कच्ची घानी तिल और मूंगफली का तेल</strong> इस्तेमाल किया जाता है। पाम ऑयल, डालडा या वनस्पति का उपयोग कभी नहीं किया जाता।",
     faq_q3: "पार्सल को सुरक्षित और ताजा रखने के लिए कैसे पैक किया जाता है?",
     faq_a3: "अचारों को इंडक्शन-सील लगे लीक-प्रूफ जार में पैक किया जाता है; मिठाइयों और स्नैक्स को फूड-ग्रेड पाउच में वैक्यूम-सील किया जाता है; पोडी को खुशबू बरकरार रखने वाले पैक में बंद किया जाता है। पूरी पैकेजिंग मजबूत और शॉक-प्रूफ होती है।",
     faq_q4: "क्या मैं सीधे व्हाट्सएप के जरिए ऑर्डर कर सकता हूं?",
@@ -2611,7 +2545,7 @@ const TRANSLATIONS = {
     faq_a6: "हां! हम DHL और FedEx एक्सप्रेस के जरिए वैक्यूम-सीलबंद पैकिंग में विदेशों में पार्सल भेजते हैं। अंतरराष्ट्रीय शिपिंग दरों के लिए कृपया व्हाट्सएप पर संपर्क करें।",
     news_tag: "ताजा बैच अपडेट",
     news_title: "दादी के परिवार (क्लब) से जुड़ें",
-    news_desc: "त्योहारी अरिसेलु, मौसमी अचार और सिलबट्टे पर पिसी ताजी पोडी बनते ही सबसे पहले जानकारी पाएं।",
+    news_desc: "त्योहारी नारियल अरिसेलु, मौसमी अचार और सिलबट्टे पर पिसी ताजी पोडी बनते ही सबसे पहले जानकारी पाएं।",
     news_btn: "क्लब से जुड़ें",
     news_disclaimer: "कोई स्पैम नहीं। महीने में केवल एक बार स्वादिष्ट और शुद्ध अपडेट।",
     footer_about: "पारंपरिक, शुद्ध और घर के बने व्यंजनों को आपके घर तक पहुंचाना हमारा संकल्प है। 100% शुद्ध गाय के घी की मिठाइयां, कच्ची घानी तेल के अचार, कुरकुरे स्नैक्स और ताजी पोडी दादी मां के आशीर्वाद से तैयार।",
@@ -2633,20 +2567,20 @@ const TRANSLATIONS = {
     foot_copyright: "होम डिलाइट्स - घर का स्वाद (दादी का प्यार). सर्वाधिकार सुरक्षित।",
 
     announcement_badge: "ताजा बैच",
-    announcement_text: "पारंपरिक अचार, शुद्ध घी के पिंडी वंटालु, कुरकुरे स्नैक्स और पोडी! <strong>₹1199 से ऊपर मुफ्त डिलीवरी</strong>",
+    announcement_text: "पारंपरिक अचार, शुद्ध घी के पिंडी वंटालु, कुरकुरे स्नैक्स और पोडी!",
     nav_home: "होम",
-    nav_menu: "हमारा मेनू (54)",
+    nav_menu: "हमारा मेनू (52)",
     nav_kitchen: "दादी की रसोई",
     nav_pairing: "पेयरिंग गाइड",
     nav_reviews: "समीक्षाएं",
     nav_faq: "अक्सर पूछे जाने वाले सवाल",
     order_via_chat: "व्हाट्सएप पर ऑर्डर",
     brand_sub: "घर का असली स्वाद • दादी का प्यार",
-    search_placeholder: "आम का अचार, गोंगुरा, चिकन, प्रॉन्स, अरिसेलु, सुन्नुंडालु, कंदी पोडी खोजें...",
+    search_placeholder: "आम का अचार, गोंगुरा, चिकन, प्रॉन्स, नारियल अरिसेलु, सुन्नुंडालु, कंदी पोडी खोजें...",
 
     hero_pill: "होम डिलाइट्स • घर का स्वाद • दादी का प्यार",
     hero_title: "घर का असली और पारंपरिक स्वाद। <span class=\"title-highlight\">अचार, शुद्ध देसी घी की मिठाइयां, नमकीन और पोडी मसाले।</span>",
-    hero_btn_menu: "मेनू देखें (54 व्यंजन)",
+    hero_btn_menu: "मेनू देखें (52 व्यंजन)",
     hero_btn_heritage: "दादी की रसोई के राज",
     hero_metric_1: "सच्ची शुरुआत • शुद्ध गुणवत्ता",
     top_cat_title: "मुख्य श्रेणियाँ",
@@ -2656,7 +2590,7 @@ const TRANSLATIONS = {
     hero_metric_3: "शून्य रसायन, 100% प्राकृतिक",
 
     trust_1_title: "100% शुद्ध देसी गाय का घी",
-    trust_1_desc: "शुद्ध गाय के घी और देसी गुड़ से बने अरिसेलु, सुन्नुंडालु, पूथारेकुलु और बोब्बटलू",
+    trust_1_desc: "शुद्ध गाय के घी और देसी गुड़ से बने नारियल अरिसेलु, सुन्नुंडालु, पूथारेकुलु और बोब्बटलू",
     trust_2_title: "मर्तबानों में धूप में पके",
     trust_2_desc: "पारंपरिक चीनी मिट्टी के मर्तबानों में प्राकृतिक रूप से तैयार स्वादिष्ट अचार",
     trust_3_title: "सिलबट्टे पर कुटी हुई पोडी",
@@ -2667,10 +2601,10 @@ const TRANSLATIONS = {
     catalog_tag: "पारंपरिक रसोई",
     catalog_title: "हाथ से बने ताजा स्वादिष्ट व्यंजन",
     catalog_desc: "शाकाहारी और मांसाहारी अचार, पारंपरिक पिंडी वंटालु, कुरकुरे स्नैक्स और ताजी पोडी। दादी की ममता से भरपूर, सीधे आपके घर तक।",
-    cat_all: "सभी व्यंजन (54)",
-    cat_veg: "शाकाहारी अचार (13)",
+    cat_all: "सभी व्यंजन (52)",
+    cat_veg: "शाकाहारी अचार (14)",
     cat_nonveg: "मांसाहारी अचार (10)",
-    cat_sweets: "पिंडी वंटालु (18)",
+    cat_sweets: "पिंडी वंटालु (15)",
     cat_snacks: "कुरकुरे नमकीन (5)",
     cat_podis: "पोडी मसाले (8)",
 
@@ -2686,7 +2620,7 @@ const TRANSLATIONS = {
     sort_rating: "ग्राहक रेटिंग",
     results_count: "कुल {total} में से {count} प्रामाणिक व्यंजन दिखाए जा रहे हैं",
     no_results_title: "कोई मेल खाने वाला व्यंजन नहीं मिला!",
-    no_results_desc: "चेक्कलु, पल्ली कारम, कंदी पोडी, अरिसेलु, चिकन या आम का अचार खोजकर देखें।",
+    no_results_desc: "चेक्कलु, पल्ली कारम, कंदी पोडी, नारियल अरिसेलु, चिकन या आम का अचार खोजकर देखें।",
     reset_filters: "सभी फ़िल्टर रीसेट करें",
 
     add_jar: "जार जोड़ें",
@@ -2695,8 +2629,6 @@ const TRANSLATIONS = {
     quick_view: "विवरण",
 
     cart_title: "दादी की टोकरी (कार्ट)",
-    cart_free_delivery: "₹1199 से अधिक के ऑर्डर पर मुफ्त डिलीवरी लागू!",
-    cart_add_for_free: "मुफ्त डिलीवरी के लिए ₹{amount} और जोड़ें",
     cart_subtotal: "व्यंजनों का योग:",
     cart_delivery: "पैकिंग व डिलीवरी शुल्क:",
     cart_total: "कुल देय राशि:",
@@ -2768,6 +2700,10 @@ const PRODUCT_TRANSLATIONS = {
     te: { title: "బెల్లం ఆవకాయ", badge: "తీపి & కారం" },
     hi: { title: "गुड़ आम का खट्टा-मीठा अचार", badge: "शाही स्वाद" }
   },
+  "pachimirchi-chintakaya-pickle": {
+    te: { title: "పచ్చిమిర్చి చింతకాయ పచ్చడి", badge: "కొత్త రుచి" },
+    hi: { title: "हरी मिर्च और कच्ची इमली का अचार", badge: "नया" }
+  },
   "chicken-bone": {
     te: { title: "చికెన్ పచ్చడి (బోన్)", badge: "నాన్-వెజ్ స్పెషల్" },
     hi: { title: "चिकन अचार (हड्डी सहित)", badge: "स्पेशल" }
@@ -2811,18 +2747,6 @@ const PRODUCT_TRANSLATIONS = {
   "jantikalu": {
     te: { title: "కరకరలాడే జంతికలు", badge: "సంప్రదాయ కరకర" },
     hi: { title: "कुरकुरी जंतिकालु (मुरुक्कू)", badge: "खस्ता नमकीन" }
-  },
-  "ghee-ariselu": {
-    te: { title: "స్వచ్ఛమైన నెయ్యి అరిసెలు", badge: "100% ఆవు నెయ్యి" },
-    hi: { title: "शुद्ध देसी घी अरिसेलु", badge: "100% गाय का घी" }
-  },
-  "nuvvulu-ariselu": {
-    te: { title: "నువ్వుల అరిసెలు", badge: "నువ్వుల ఘుమఘుమ" },
-    hi: { title: "तिल अरिसेलु", badge: "तिल की खुशबू" }
-  },
-  "ariselu": {
-    te: { title: "సంప్రదాయ అరిసెలు", badge: "బెల్లం అరిసెలు" },
-    hi: { title: "पारंपरिक अरिसेलु", badge: "गुड़ का स्वाद" }
   },
   "kobbari-ariselu": {
     te: { title: "కొబ్బరి అరిసెలు", badge: "తాజా కొబ్బరి" },
@@ -3066,7 +2990,7 @@ function renderCatalog() {
       <div style="grid-column: 1/-1; text-align: center; padding: 60px 20px; background: #FFF; border-radius: 20px;">
         <i class="fa-solid fa-cookie-bite" style="font-size: 3rem; color: #D97706; margin-bottom: 16px;"></i>
         <h3>No matching delicacies found!</h3>
-        <p style="color: #6B625B; margin: 8px 0 20px;">Try searching for "Chekkalu", "Palli Karam", "Kandi Podi", "Curry Karam", "Ariselu", or "Chicken".</p>
+        <p style="color: #6B625B; margin: 8px 0 20px;">Try searching for "Chekkalu", "Palli Karam", "Kandi Podi", "Curry Karam", "Kobbari Ariselu", or "Chicken".</p>
         <button class="btn btn-secondary" onclick="resetAllFilters()">Reset All Filters</button>
       </div>
     `;
@@ -3107,8 +3031,8 @@ function renderCatalog() {
           <div class="product-rating-row">
             <div class="product-stars">
               <i class="fa-solid fa-star"></i>
-              <strong>${item.rating}</strong>
-              <span>(${item.reviewsCount})</span>
+              <strong>${item.reviewsCount ? item.rating : "New"}</strong>
+              ${item.reviewsCount ? `<span>(${item.reviewsCount})</span>` : ""}
             </div>
             ${indicatorHtml}
           </div>
@@ -3271,7 +3195,7 @@ function renderCategoryView() {
     grid.innerHTML = `
       <div class="cv-empty">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <p>No delicacies found for "${safeEscape(searchEl.value.trim())}".<br>Try "Gongura", "Chicken", "Ariselu" or "Podi".</p>
+        <p>No delicacies found for "${safeEscape(searchEl.value.trim())}".<br>Try "Gongura", "Chicken", "Kobbari Ariselu" or "Podi".</p>
       </div>`;
     return;
   }
@@ -3539,12 +3463,11 @@ function removeCartItem(index) {
   showToast(`Removed ${item.title} (${item.size}) from box`);
 }
 
-// Delivery pricing: free above threshold, otherwise charged by state (null = state not chosen yet)
-const FREE_DELIVERY_THRESHOLD = 1199;
+// Delivery pricing: charged by state on every order (null = state not chosen yet)
 const STATE_DELIVERY_CHARGES = { "Andhra Pradesh": 90, "Other States": 120 };
 
 function getDeliveryCharge(subtotal) {
-  if (subtotal === 0 || subtotal >= FREE_DELIVERY_THRESHOLD) return 0;
+  if (subtotal === 0) return 0;
   const charge = STATE_DELIVERY_CHARGES[custStateInput?.value];
   return charge === undefined ? null : charge;
 }
@@ -3555,8 +3478,6 @@ function updateCartUI() {
   const totalCount = AppState.cart.reduce((sum, item) => sum + item.quantity, 0);
   syncCategoryViewCart();
   const subtotal = AppState.cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
-  const freeThreshold = FREE_DELIVERY_THRESHOLD;
-  const isFreeDelivery = subtotal >= freeThreshold || subtotal === 0;
   const deliveryCharge = getDeliveryCharge(subtotal);
   const total = subtotal > 0 ? subtotal + (deliveryCharge || 0) : 0;
 
@@ -3566,25 +3487,9 @@ function updateCartUI() {
   const mobCartBadge = document.getElementById("mobCartBadge");
   if (mobCartBadge) mobCartBadge.textContent = totalCount;
 
-  // Free shipping progress bar
-  if (shippingProgressFill && shippingProgressText) {
-    if (subtotal === 0) {
-      shippingProgressFill.style.width = "0%";
-      shippingProgressText.innerHTML = `Add <strong>₹${freeThreshold}</strong> for FREE Delivery!`;
-    } else if (subtotal < freeThreshold) {
-      const remaining = freeThreshold - subtotal;
-      const pct = Math.min(100, Math.round((subtotal / freeThreshold) * 100));
-      shippingProgressFill.style.width = `${pct}%`;
-      shippingProgressText.innerHTML = `Add <strong>₹${remaining}</strong> more for <strong>FREE Delivery</strong>!`;
-    } else {
-      shippingProgressFill.style.width = "100%";
-      shippingProgressText.innerHTML = `🎉 <strong>Congratulations!</strong> You unlocked FREE Delivery!`;
-    }
-  }
-
   // Subtotal & Total
   if (cartSubtotal) cartSubtotal.textContent = `₹${subtotal}`;
-  if (cartDeliveryCharge) cartDeliveryCharge.textContent = isFreeDelivery ? "FREE" : deliveryCharge === null ? "Select State" : `₹${deliveryCharge}`;
+  if (cartDeliveryCharge) cartDeliveryCharge.textContent = deliveryCharge === null ? "Select State" : `₹${deliveryCharge}`;
   if (cartTotal) cartTotal.textContent = `₹${total}`;
 
   const cartFooterTotal = document.getElementById("cartFooterTotal");
@@ -3592,16 +3497,10 @@ function updateCartUI() {
 
   const footerDeliveryStatus = document.getElementById("footerDeliveryStatus");
   if (footerDeliveryStatus) {
-    if (subtotal === 0) {
-      footerDeliveryStatus.textContent = "₹90 AP / ₹120 Other States";
-      footerDeliveryStatus.className = "footer-delivery-status";
-    } else if (isFreeDelivery) {
-      footerDeliveryStatus.innerHTML = '<i class="fa-solid fa-circle-check"></i> FREE Delivery';
-      footerDeliveryStatus.className = "footer-delivery-status free";
-    } else {
-      footerDeliveryStatus.textContent = `+₹${freeThreshold - subtotal} for FREE Delivery`;
-      footerDeliveryStatus.className = "footer-delivery-status";
-    }
+    footerDeliveryStatus.textContent = subtotal === 0 || deliveryCharge === null
+      ? "₹90 AP / ₹120 Other States"
+      : `Incl. ₹${deliveryCharge} delivery`;
+    footerDeliveryStatus.className = "footer-delivery-status";
   }
 
   // Toggle visibility of bill summary, delivery details, safe badge & checkout footer when empty
@@ -4688,8 +4587,8 @@ function openQuickView(productId) {
         <div class="product-rating-row" style="margin-bottom: 12px;">
           <div class="product-stars">
             <i class="fa-solid fa-star"></i>
-            <strong>${item.rating}</strong>
-            <span>(${item.reviewsCount} reviews)</span>
+            <strong>${item.reviewsCount ? item.rating : "New"}</strong>
+            ${item.reviewsCount ? `<span>(${item.reviewsCount} reviews)</span>` : ""}
           </div>
           ${item.category === 'pindi-vantalu' || item.category === 'sweets'
             ? `<span style="font-size: 0.78rem; font-weight: 700; color: #B45309; background: #FEF3C7; padding: 3px 10px; border-radius: 12px; display: inline-flex; align-items: center; gap: 4px;"><i class="fa-solid fa-cookie-bite"></i> Pindi Vantalu</span>`
@@ -4884,22 +4783,22 @@ function renderPairing(dishKey) {
     "festive-thali": {
       te: {
         badge: "పండుగ సంప్రదాయం",
-        title: "పండుగ విందు & స్వచ్ఛమైన నెయ్యి అరిసెలు",
-        quote: "అమ్మమ్మ నేతి అరిసెలు మరియు సున్నుండలు లేకుండా ఏ పండుగ సంపూర్ణం కాదు. స్వచ్ఛమైన ఆవు నెయ్యి మరియు తాటి బెల్లం నోట్లో కరిగిపోతాయి.",
+        title: "పండుగ విందు & కొబ్బరి అరిసెలు",
+        quote: "అమ్మమ్మ కొబ్బరి అరిసెలు మరియు సున్నుండలు లేకుండా ఏ పండుగ సంపూర్ణం కాదు. స్వచ్ఛమైన ఆవు నెయ్యి మరియు తాటి బెల్లం నోట్లో కరిగిపోతాయి.",
         features: [
-          "సిగ్నేచర్ కాంబో: నేతి అరిసెలు & బెల్లం సున్నుండలు",
+          "సిగ్నేచర్ కాంబో: కొబ్బరి అరిసెలు & బెల్లం సున్నుండలు",
           "రుచి: స్వచ్ఛమైన ఆవు నెయ్యి, బెల్లం తీపి & యాలకుల సువాసన",
           "చిట్కా: పండుగ రోజుల్లో కొబ్బరి అరిసెలు మరియు సున్నుండలతో స్వాగతం పలకండి"
         ]
       },
       hi: {
         badge: "त्योहारी परंपरा",
-        title: "त्योहारी दावत और शुद्ध देसी घी अरिसेलु",
-        quote: "दादी मां के नेती अरिसेलु और सुन्नुंडालु के बिना कोई भी त्योहार अधूरा है। भरपूर गाय का घी और देसी गुड़ मुंह में घुल जाते हैं।",
+        title: "त्योहारी दावत और नारियल अरिसेलु",
+        quote: "दादी मां के नारियल अरिसेलु और सुन्नुंडालु के बिना कोई भी त्योहार अधूरा है। भरपूर गाय का घी और देसी गुड़ मुंह में घुल जाते हैं।",
         features: [
-          "सिग्नेचर जोड़ी: नेती अरिसेलु और गुड़ सुन्नुंडालु",
+          "सिग्नेचर जोड़ी: नारियल अरिसेलु और गुड़ सुन्नुंडालु",
           "स्वाद: शुद्ध गाय का घी, देसी गुड़ की मिठास और इलायची की महक",
-          "टिप: मेहमानों को गरमा-गरम चाय के साथ अरिसेलु परोसें"
+          "टिप: मेहमानों को गरमा-गरम चाय के साथ नारियल अरिसेलु परोसें"
         ]
       }
     },

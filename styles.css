@@ -4254,9 +4254,9 @@ body.lang-hi .brand-name {
   animation: reviews-marquee-ltr var(--marquee-duration, 40s) linear infinite;
 }
 
-.reviews-grid.is-marquee:hover .reviews-marquee-track,
-.reviews-grid.is-marquee:focus-within .reviews-marquee-track,
-.reviews-grid.is-marquee:active .reviews-marquee-track {
+/* Click/tap toggles .paused (theme.js). No :hover here: it sticks after a tap on phones. */
+.reviews-grid.is-marquee { cursor: pointer; }
+.reviews-grid.is-marquee.paused .reviews-marquee-track {
   animation-play-state: paused;
 }
 
@@ -4536,7 +4536,7 @@ body.lang-hi .brand-name {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 752 / 1024;
+  aspect-ratio: 1024 / 1322;
 }
 
 .hero-menu-card-hint {
